@@ -1,0 +1,12 @@
+{
+  "appId": "com.hisabi.supermarket.pos",
+  "appName": "حسابي ماركت",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#f4f6f5"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
